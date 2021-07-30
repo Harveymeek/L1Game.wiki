@@ -20,6 +20,7 @@ Asteroidspeed
 Asteroidsize
 
 gameRun = true // this is for running game and game over
+
 events: 
 KeyW // runs keyPressed function
 KeyA // runs keyPressed function
