@@ -5,7 +5,7 @@ How do you win / loose:
 the objective is not to win but accumulate points after each second and try to achieve a higher score by surviving longer and you lose by hitting an asteroid which resets your score.
 
 What keys are used to play:
-the W, S, A, D keys are required to move your character up, down, left and right.
+the up, down, left and right arrow keys are required to move your character up, down, left and right.
 
 what vars , constants and functions are needed:
 P-player
