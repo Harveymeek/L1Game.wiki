@@ -2,7 +2,7 @@ What is the game:
 Stellar, is an endless runner type game where you are in a space ship(grey square) trying to maneuver around asteroids(green, yellow, red, purple squares) flying towards you on a horizontal axis.
 
 How do you win / loose:
-the objective is not to win but accumulate points after enemies hit the back edge of the screen and try to achieve a higher score by surviving longer and you lose by hitting an asteroid(enemy) which resets your score after being hit three times.
+the objective is not to win but accumulate points after enemies hit the back edge of the screen and try to achieve a higher score by surviving longer and you lose by hitting an asteroid(green, yellow, red, purple squares) which ends the game and displays a death screen with the player's name and score.
 
 Note: score changed to increase after enemies hit the edge instead of originally, after each second passing as it was easier to implement.
 Note: changed to give player three lives instead of one, as it would make the game more fair.
