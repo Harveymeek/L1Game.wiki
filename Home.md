@@ -106,11 +106,13 @@ colorRect
 // draws rectangle gets x,y,w,h, color  
 
 
-Describe 2 relevant implications 
+Describing 2 relevant implications:
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
 
-aesthetics = ensuring that that the program is appealing and user friendly by design
+aesthetics = ensuring that the program looks appealing and is user friendly by design
+
+
 
 explaining 2 relevant implications 
 
